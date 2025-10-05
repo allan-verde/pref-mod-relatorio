@@ -1,0 +1,17 @@
+# ignora tudo em saida, exceto arquivos de exemplo
+/saida
+!/saida/exemplo.json
+/xml
+
+# Virtual environments
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Caches
+/__pycache__
