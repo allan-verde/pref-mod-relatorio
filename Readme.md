@@ -18,7 +18,7 @@ Ferramenta minimalista para transformar o XML de movimento econômico em JSON fi
 
 ## Instalação (rápido)
 ```bash
-python -m venv .venv;.\.venv\Scripts\Activate.ps1
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --user -r requirements.txt
 python main.py
